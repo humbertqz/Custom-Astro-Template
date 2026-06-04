@@ -1,0 +1,36 @@
+/*
+-----------------------------
+Fonts
+-----------------------------
+*/
+$font: "Cairo"; // Variable
+$fontDisplay: "Poppins"; // 200, 400, 700
+
+/*
+-----------------------------
+Colores
+-----------------------------
+*/
+$fontColor: #4a4d51;
+$orange: #ff8244;
+$orangeHover: #ff5a08;
+$blue: #1a62c7;
+$blue2: #2761ad;
+$darkBlue: #1d343f;
+$skyBlue: #b8ddf9;
+$gray: #f5f1f0;
+
+/*
+-----------------------------
+Media queries
+-----------------------------
+*/
+$break-xxl: "(min-width: 1600px)";
+$break-xl: "(min-width: 1400px)";
+$break-lg: "(min-width: 1200px)";
+$break-md: "(min-width: 992px)";
+$break-sm: "(min-width: 768px)";
+$break-xs: "(min-width: 576px)";
+$break-480: "(min-width: 480px)";
+$break-420: "(min-width: 420px)";
+$break-320: "(min-width: 320px)";

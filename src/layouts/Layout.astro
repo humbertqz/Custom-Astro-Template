@@ -1,0 +1,70 @@
+---
+export interface Props {
+	title: string;
+	description: string;
+	img: string;
+}
+
+const { title, description, img } = Astro.props;
+
+const company = 'Astro';
+
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+import "../assets/scss/global.scss";
+---
+
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="generator" content={Astro.generator} />
+
+		<title>{`${title} - ${company}`}</title>
+		<meta name="description" content={description} />
+
+		<meta property="og:title" content={`${title} - ${company}`} />
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content={company} />
+		<meta property="og:description" content={description} />
+		<meta property="og:locale" content="es" />
+		<meta property="og:image" content={img} />
+		<meta property="og:image:secure_url" content={img} />
+		<meta property="og:image:type" content="image/jpeg" />
+
+		<meta name="twitter:card" content="summary" />
+		<meta name="twitter:title" content={`${title} - ${company}`} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={img} />
+
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+	</head>
+	<body>
+		<Header/>
+		<slot />
+		<Footer/>
+	</body>
+</html>
+
+<script>
+import AOS from "aos";
+
+/*
+-------------------------------
+Animaciones scroll
+-------------------------------
+*/
+AOS.init();
+
+var scrollRef = 0;
+window.addEventListener("scroll", function () {
+	// increase value up to 10, then refresh AOS
+	if (scrollRef <= 10) {
+		scrollRef++;
+	} else {
+		AOS.refresh();
+	}
+});
+</script>
